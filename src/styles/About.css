@@ -1,0 +1,63 @@
+.about-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 250px;           /* حجم افتراضي للبطاقة */
+  padding: 20px;
+  border-radius: 10px;    /* حواف مستديرة */
+  background-color: #bde0a8; /* خلفية هادئة أخضر فاتح */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.8); /* ظل أسود فاح */
+  text-decoration: none;
+  color: #000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.about-card:hover {
+  transform: scale(1.1); /* تكبير بنسبة 20% عند hover */
+  box-shadow: 0 12px 30px rgba(0,0,0,1); /* زيادة الظل */
+ background-color: #f0f8f0; /* خلفية هادئة أخضر فاتح */
+}
+
+.about-icon {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 1px;
+}
+.about-page {
+  padding: 50px 20px;
+  background-color: #f0f8f0; /* خلفية هادئة */
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap; /* متجاوبة */
+}
+
+.about-image img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+.about-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #186609;
+}
+
+.about-text p {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  line-height: 1.6;
+  color: #333;
+}

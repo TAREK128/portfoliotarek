@@ -1,0 +1,51 @@
+.my-skill-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #bde0a8;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    text-decoration: none;
+    color: #000;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.my-skill-card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.8);
+    background-color: #f0f8f0;
+}
+
+.my-skill-card-content {
+    width: 100%;
+}
+
+.my-skill-image img {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    
+    
+    object-fit: cover;
+}
+
+.my-skill-text h2 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    color: #0d0e0c;
+}
+
+.my-skill-text p {
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.my-skill-text {
+    width: 100%;
+}

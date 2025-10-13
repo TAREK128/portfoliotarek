@@ -1,0 +1,86 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #faf8f8;
+  color: #186609a9;
+}
+
+.header .logo h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.header .nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+    font-size: 1.2rem;
+}
+
+.header .nav a {
+  background: #bde0a8;
+  color: rgb(29, 28, 28);
+  padding: 8px 18px;    
+  text-decoration: none;
+  border-radius: 10px;
+  box-shadow: 0 8px 10px rgb(35 24 24 / 60%);
+  display: inline-block;
+  font-weight: 700;
+  transition: 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header .nav a:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 15px rgb(35 24 24 / 80%);
+  background-color: #a5d28e;   /* درجة أغمق عند التحويم */
+}
+
+
+/* ✅ الشاشات المتوسطة (تابلت) */
+@media (max-width: 1024px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header .logo h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .header .nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+}
+
+/* ✅ الشاشات الصغيرة (جوال) */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* اسم الموقع في المنتصف */
+  .header .logo h1 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+
+  /* توزيع الروابط على شكل شبكة من 4 عناصر */
+  .header .nav ul {
+        display: flex;
+        justify-content: space-between;
+    gap: 0.8rem;
+  }
+
+  .header .nav a {
+    font-size: 1rem;
+  }
+}

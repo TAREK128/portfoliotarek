@@ -1,0 +1,26 @@
+.heroi {
+  width: 100%;                 /* عرض كامل */
+  height: 200px;               /* ارتفاع قصير */
+  background-size: cover;      /* تمتد الصورة بدون تكرار */
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;         /* توسيط النص عمودي */
+  justify-content: center;     /* توسيط النص أفقي */
+}
+
+
+.hero-content {
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+
+}
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px; /* مسافة بين البطاقات */
+  margin-top: 50px;
+  flex-wrap: wrap; /* لتجنب انكسار الصفحة على الشاشات الصغيرة */
+}

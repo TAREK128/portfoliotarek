@@ -1,0 +1,122 @@
+/* src/styles/Contact.css */
+
+.contact {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #fec82765;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* العنوان */
+.contact h2 {
+  font-size: 2.5rem;
+  color: #186609;
+  margin-bottom: 1.5rem;
+}
+
+/* صورة القسم */
+.contact-image {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.contact-image img {
+  width: 180px;
+  height: auto;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.contact-image img:hover {
+  width: 200px;
+}
+
+/* النموذج */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0d0e0c;
+  text-align: left;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #bde0a8;
+  border-radius: 5px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #186609;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* زر الإرسال */
+button {
+  background-color: #0ee47988;
+  color: #1d1616;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+  background-color: #d1e703;
+  transform: scale(1.05);
+}
+
+/* الرسائل */
+.success {
+  color: #186609;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.error {
+  color: red;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .contact {
+    padding: 1.5rem;
+  }
+
+  .contact h2 {
+    font-size: 2rem;
+  }
+
+  label {
+    font-size: 0.95rem;
+  }
+}

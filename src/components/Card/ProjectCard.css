@@ -1,0 +1,40 @@
+/* src/styles/ProjectCard.css */
+.proj-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #bde0a8;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  text-decoration: none;
+  color: #000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.proj-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.8);
+  background-color: #f0f8f0;
+}
+
+.proj-icon {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.proj-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+  color: #0d0e0c;
+}
+
+.proj-card p {
+  font-size: 1rem;
+  color: #333;
+}
